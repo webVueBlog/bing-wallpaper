@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Mon Nov 30 2026 06:31:48 GMT+0000 (Coordinated Universal Time) -->
-  ![Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-11-30Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg)
+<!--  Tue Dec 01 2026 14:35:21 GMT+0000 (Coordinated Universal Time) -->
+  ![Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-02Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)
   
 <!-- END -->
