@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Tue Dec 01 2026 14:35:21 GMT+0000 (Coordinated Universal Time) -->
-  ![Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-02Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)
+<!--  Wed Dec 02 2026 20:21:31 GMT+0000 (Coordinated Universal Time) -->
+  ![The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-03The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)
   
 <!-- END -->
