@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Wed Dec 09 2026 09:57:04 GMT+0000 (Coordinated Universal Time) -->
-  ![Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-10Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg)
+<!--  Thu Dec 10 2026 13:16:04 GMT+0000 (Coordinated Universal Time) -->
+  ![Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-11Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg)
   
 <!-- END -->
