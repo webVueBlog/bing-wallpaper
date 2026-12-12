@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Fri Dec 11 2026 13:53:26 GMT+0000 (Coordinated Universal Time) -->
-  ![Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-12Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg)
+<!--  Sat Dec 12 2026 13:51:33 GMT+0000 (Coordinated Universal Time) -->
+  ![Poinsettia plant (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-13Poinsettia plant (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg)
   
 <!-- END -->
