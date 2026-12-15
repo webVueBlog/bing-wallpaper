@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Mon Dec 14 2026 12:42:58 GMT+0000 (Coordinated Universal Time) -->
-  ![Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-15Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg)
+<!--  Tue Dec 15 2026 18:34:28 GMT+0000 (Coordinated Universal Time) -->
+  ![Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-16Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)
   
 <!-- END -->
