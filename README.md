@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Tue Dec 15 2026 18:34:28 GMT+0000 (Coordinated Universal Time) -->
-  ![Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-16Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)
+<!--  Wed Dec 16 2026 11:09:34 GMT+0000 (Coordinated Universal Time) -->
+  ![Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-17Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg)
   
 <!-- END -->
