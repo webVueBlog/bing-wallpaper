@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Sun Dec 20 2026 03:51:27 GMT+0000 (Coordinated Universal Time) -->
-  ![Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-20Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)
+<!--  Mon Dec 21 2026 04:14:43 GMT+0000 (Coordinated Universal Time) -->
+  ![Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-21Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)
   
 <!-- END -->
