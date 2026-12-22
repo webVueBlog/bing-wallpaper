@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Mon Dec 21 2026 04:14:43 GMT+0000 (Coordinated Universal Time) -->
-  ![Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-21Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)
+<!--  Tue Dec 22 2026 05:44:09 GMT+0000 (Coordinated Universal Time) -->
+  ![The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-22The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg)
   
 <!-- END -->
