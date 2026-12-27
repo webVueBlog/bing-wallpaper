@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Sat Dec 26 2026 04:48:18 GMT+0000 (Coordinated Universal Time) -->
-  ![Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-26Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg)
+<!--  Sun Dec 27 2026 04:36:13 GMT+0000 (Coordinated Universal Time) -->
+  ![Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-27Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg)
   
 <!-- END -->
