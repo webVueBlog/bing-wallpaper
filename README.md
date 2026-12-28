@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Sun Dec 27 2026 04:36:13 GMT+0000 (Coordinated Universal Time) -->
-  ![Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-27Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg)
+<!--  Mon Dec 28 2026 04:58:47 GMT+0000 (Coordinated Universal Time) -->
+  ![Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-28Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg)
   
 <!-- END -->
