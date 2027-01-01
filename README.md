@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Thu Dec 31 2026 05:14:14 GMT+0000 (Coordinated Universal Time) -->
-  ![Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2026-12-31Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)
+<!--  Fri Jan 01 2027 05:38:13 GMT+0000 (Coordinated Universal Time) -->
+  ![Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2027-01-01Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)
   
 <!-- END -->
