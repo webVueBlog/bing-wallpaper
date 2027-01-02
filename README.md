@@ -7,7 +7,7 @@
 使用 deno、Github Actions 自动抓取 Bing 每日超清壁纸（4K）
 
 <!-- BEGIN -->
-<!--  Fri Jan 01 2027 05:38:13 GMT+0000 (Coordinated Universal Time) -->
-  ![Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2027-01-01Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)
+<!--  Sat Jan 02 2027 05:00:36 GMT+0000 (Coordinated Universal Time) -->
+  ![Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&pid=hp&w=1000&rs=1&c=4)Today: [2027-01-02Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)
   
 <!-- END -->
